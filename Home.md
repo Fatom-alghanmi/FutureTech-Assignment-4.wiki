@@ -26,7 +26,7 @@ FutureTech envisions a world where technology amplifies human potential while re
 
 # **License**
 
-For FutureTech, the recommended licenses are the MIT License or the Apache 2.0 License, depending on the desired level of control and collaboration:
+For FutureTech, the recommended licenses are the MIT License, the Apache 2.0 License or GNU General Public License, depending on the desired level of control and collaboration:
 
 1. MIT License
 Overview: The MIT License is one of the most permissive open-source licenses, allowing anyone to freely use, modify, and distribute the software, including for commercial purposes, as long as the original copyright notice and license are included.
@@ -37,6 +37,11 @@ Overview: The Apache 2.0 License is also permissive but includes additional prot
 Best for: Ensuring contributors cannot later claim patents related to their contributions, and for enterprise adoption where patent protection and clearer legal terms are valued.
 Recommendation
 For FutureTech, the MIT License is a strong choice. It encourages widespread collaboration, is simple to implement, and aligns with a mission of openness and innovation. If greater legal protections and patent clarity are desired, the Apache 2.0 License would be a suitable alternative.
+
+3. GNU General Public License (GPL) 3.0
+Requires modifications to also be open-source, promoting software freedom.
+Best for projects prioritizing open-source continuity and transparency.
+
 
 
 [MIT License](https://mit-license.org/)
